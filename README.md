@@ -1,0 +1,2 @@
+# inventaris.warehouse
+web
